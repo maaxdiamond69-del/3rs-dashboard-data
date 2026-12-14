@@ -489,13 +489,13 @@
     "tracking": "HKVZVRW6",
     "active": true,
     "base": 1,
-    "sent": 12879
+    "sent": 12899
   },
   "1911409690": {
     "tracking": "K5DF5V8J",
     "active": true,
     "base": 0,
-    "sent": 11740
+    "sent": 11760
   },
   "540411979": {
     "tracking": "UFAZJLVT",
@@ -507,6 +507,6 @@
     "tracking": "JJ72MJY9",
     "active": true,
     "base": 422,
-    "sent": 200
+    "sent": 220
   }
 }
