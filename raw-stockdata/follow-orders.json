@@ -524,19 +524,19 @@
   "9948257565": {
     "tracking": "73CNZSRB",
     "base": 1329,
-    "sent": 6398,
+    "sent": 6418,
     "active": true
   },
   "224568078": {
     "tracking": "2BDGV2WN",
     "base": 1050,
-    "sent": 6228,
+    "sent": 6248,
     "active": true
   },
   "1097766858": {
     "tracking": "9NWQ37DG",
     "base": 1028,
-    "sent": 6068,
+    "sent": 6088,
     "active": true
   },
   "977980444": {
@@ -561,18 +561,18 @@
     "tracking": "SRVL4UTY",
     "active": true,
     "base": 3416,
-    "sent": 3256
+    "sent": 3276
   },
   "1005440920": {
     "tracking": "88XBXQBH",
     "active": true,
     "base": 1,
-    "sent": 2998
+    "sent": 3018
   },
   "3596149633": {
     "tracking": "48K6NYWQ",
     "active": true,
     "base": 1,
-    "sent": 2464
+    "sent": 2484
   }
 }
