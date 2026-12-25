@@ -489,19 +489,19 @@
     "tracking": "HKVZVRW6",
     "active": true,
     "base": 1,
-    "sent": 50522
+    "sent": 50542
   },
   "1911409690": {
     "tracking": "K5DF5V8J",
     "active": true,
     "base": 0,
-    "sent": 43416
+    "sent": 43436
   },
   "540411979": {
     "tracking": "UFAZJLVT",
     "active": true,
     "base": 1,
-    "sent": 3940
+    "sent": 3960
   },
   "1906539974": {
     "tracking": "JJ72MJY9",
@@ -524,19 +524,19 @@
   "9948257565": {
     "tracking": "73CNZSRB",
     "base": 1329,
-    "sent": 18011,
+    "sent": 18031,
     "active": true
   },
   "224568078": {
     "tracking": "2BDGV2WN",
     "base": 1050,
-    "sent": 17602,
+    "sent": 17622,
     "active": true
   },
   "1097766858": {
     "tracking": "9NWQ37DG",
     "base": 1028,
-    "sent": 17204,
+    "sent": 17224,
     "active": true
   },
   "977980444": {
@@ -561,54 +561,54 @@
     "tracking": "SRVL4UTY",
     "active": true,
     "base": 3416,
-    "sent": 14152
+    "sent": 14172
   },
   "1005440920": {
     "tracking": "88XBXQBH",
     "active": true,
     "base": 1,
-    "sent": 13655
+    "sent": 13675
   },
   "3596149633": {
     "tracking": "48K6NYWQ",
     "active": true,
     "base": 1,
-    "sent": 12881
+    "sent": 12901
   },
   "549613102": {
     "tracking": "L5CJYLMM",
     "active": true,
     "base": 3,
-    "sent": 10020
+    "sent": 10040
   },
   "10262510": {
     "tracking": "TG8WFY2J",
     "active": true,
     "base": 69,
-    "sent": 3719
+    "sent": 3739
   },
   "6979423910": {
     "tracking": "Z28X7BJ3",
     "active": true,
     "base": 24,
-    "sent": 960
+    "sent": 980
   },
   "6978501424": {
     "tracking": "G794KEUF",
     "active": true,
     "base": 0,
-    "sent": 840
+    "sent": 860
   },
   "2641699267": {
     "tracking": "UNU3Y6RG",
     "active": true,
     "base": 3,
-    "sent": 800
+    "sent": 820
   },
   "1100767228": {
     "tracking": "J5GYZXZN",
     "active": true,
     "base": 272,
-    "sent": 580
+    "sent": 600
   }
 }
