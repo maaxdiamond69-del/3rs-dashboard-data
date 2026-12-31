@@ -621,13 +621,13 @@
     "tracking": "YZBKN4RG",
     "active": true,
     "base": 1,
-    "sent": 59721
+    "sent": 59741
   },
   "2378713637": {
     "tracking": "EJRXF9YU",
     "active": true,
     "base": 0,
-    "sent": 45756
+    "sent": 45776
   },
   "3266295619": {
     "tracking": "TB7BLS2Q",
@@ -639,19 +639,19 @@
     "tracking": "3G3LJ5BZ",
     "active": true,
     "base": 0,
-    "sent": 42674
+    "sent": 42694
   },
   "2631098242": {
     "tracking": "FR3NW9T2",
     "active": true,
     "base": 1,
-    "sent": 25140
+    "sent": 25160
   },
   "2730084066": {
     "tracking": "SDBD6H4L",
     "active": true,
     "base": 679,
-    "sent": 24480
+    "sent": 24500
   },
   "1063177922": {
     "tracking": "38KTGHHR",
@@ -663,72 +663,72 @@
     "tracking": "PTXANAWR",
     "active": true,
     "base": 252,
-    "sent": 15698
+    "sent": 15718
   },
   "1282306190": {
     "tracking": "TCMES5Y7",
     "active": true,
     "base": 0,
-    "sent": 13460
+    "sent": 13480
   },
   "2742024543": {
     "tracking": "EC62MKMZ",
     "active": true,
     "base": 0,
-    "sent": 8400
+    "sent": 8420
   },
   "612299529": {
     "tracking": "GJS556XB",
     "active": true,
     "base": 0,
-    "sent": 5160
+    "sent": 5180
   },
   "2146768836": {
     "tracking": "QYZU6VD9",
     "active": true,
     "base": 4,
-    "sent": 4440
+    "sent": 4460
   },
   "1933892537": {
     "tracking": "Y286LY96",
     "active": true,
     "base": 45,
-    "sent": 3220
+    "sent": 3240
   },
   "391472461": {
     "tracking": "HQKBEHXQ",
     "active": true,
     "base": 10,
-    "sent": 3160
+    "sent": 3180
   },
   "291222400": {
     "tracking": "ASJ2V8W2",
     "active": true,
     "base": 752,
-    "sent": 2980
+    "sent": 3000
   },
   "942627738": {
     "tracking": "R5GFXX9B",
     "active": true,
     "base": 0,
-    "sent": 2940
+    "sent": 2960
   },
   "197179277": {
     "tracking": "JL42QWYP",
     "active": true,
     "base": 0,
-    "sent": 2900
+    "sent": 2920
   },
   "103936109": {
     "tracking": "W6QFCEHT",
     "active": true,
     "base": 0,
-    "sent": 2840
+    "sent": 2860
   },
   "888589157": {
     "tracking": "SWWRVXFP",
     "active": true,
     "base": 3,
-    "sent": 2800
+    "sent": 2820
   }
 }
